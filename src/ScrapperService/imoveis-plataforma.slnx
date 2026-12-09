@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Seedwork/">
+    <Project Path="../Domain.Seedwork/Domain.Seedwork.csproj" />
+  </Folder>
+  <Project Path="Imoveis.Scrapper.Domain/Imoveis.Scrapper.Domain.csproj" Id="701f4cb3-548c-450f-a17e-de976f9c1294" />
+  <Project Path="Imoveis.Scrapper/Imoveis.Scrapper.csproj" />
+</Solution>
